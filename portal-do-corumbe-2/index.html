@@ -17,19 +17,19 @@
 <style>
 /* Coluna única no formato de celular, mar e areia do Guarujá, serifa só nos títulos */
 :root{
-  --areia:#D5D5D1;
-  --papel:#F1F1EE;
+  --areia:#D3DECB;
+  --papel:#F3F7EF;
   --branco:#FFFFFF;
-  --tinta:#16272F;
-  --suave:#687C86;
-  --mar:#1F5E80;
-  --mar-claro:#E1EBF1;
-  --linha:#E0DFD9;
+  --tinta:#1B2C21;
+  --suave:#5F7466;
+  --mar:#2E7B47;
+  --mar-claro:#E7F4E2;
+  --linha:#DDE6D6;
   --preencher-fundo:#FBEEDA;
   --preencher-tinta:#8F5A12;
   --alerta-fundo:#FAE8E8;
   --alerta-tinta:#95332F;
-  --verde-marca:#1F5E80; --ouro-marca:#A86F3E;
+  --verde-marca:#2E7B47; --ouro-marca:#8CC37A;
   --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --texto:"Karla","Helvetica Neue",Arial,sans-serif;
   --raio:14px;
@@ -48,7 +48,7 @@ body{
 @media (min-width:720px){
   body{
     background:
-      radial-gradient(900px 520px at 50% -10%, #C6D6DA 0%, rgba(198,214,218,0) 70%),
+      radial-gradient(900px 520px at 50% -10%, #CDE6C2 0%, rgba(205,230,194,0) 70%),
       var(--areia);
     padding:28px 16px;
   }
@@ -63,7 +63,7 @@ body{
   .app{
     min-height:0;
     border-radius:24px;
-    box-shadow:0 24px 60px rgba(22,39,47,.13), 0 2px 6px rgba(22,39,47,.06);
+    box-shadow:0 24px 60px rgba(27,44,33,.13), 0 2px 6px rgba(27,44,33,.06);
     overflow:hidden;
   }
 }
@@ -72,8 +72,8 @@ body{
 .pag > *{position:relative;z-index:1}
 .pag::before,.pag::after{content:"";position:absolute;z-index:0;pointer-events:none;
   background-repeat:no-repeat;background-position:center;background-size:contain}
-.pag::before{top:-34px;right:-84px;width:272px;height:245px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20180%27%20fill%3D%27none%27%20stroke%3D%27%23E3E1DA%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M18%2086%20L100%2019%20L182%2086%27%2F%3E%3Cpath%20d%3D%27M34%2084%20V164%20H166%20V84%27%2F%3E%3Cpath%20d%3D%27M86%20164%20V118%20H114%20V164%27%2F%3E%3Crect%20x%3D%2754%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27121%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M148%2050%20V31%20H160%20V60%27%2F%3E%3Cpath%20d%3D%27M8%20164%20H192%27%2F%3E%3C%2Fsvg%3E");opacity:1}
-.pag::after{bottom:14px;left:-46px;width:150px;height:135px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20180%27%20fill%3D%27none%27%20stroke%3D%27%23E8E6E0%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M18%2086%20L100%2019%20L182%2086%27%2F%3E%3Cpath%20d%3D%27M34%2084%20V164%20H166%20V84%27%2F%3E%3Cpath%20d%3D%27M86%20164%20V118%20H114%20V164%27%2F%3E%3Crect%20x%3D%2754%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27121%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M148%2050%20V31%20H160%20V60%27%2F%3E%3Cpath%20d%3D%27M8%20164%20H192%27%2F%3E%3C%2Fsvg%3E");opacity:1}
+.pag::before{top:-34px;right:-84px;width:272px;height:245px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20180%27%20fill%3D%27none%27%20stroke%3D%27%23D9E5D0%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M18%2086%20L100%2019%20L182%2086%27%2F%3E%3Cpath%20d%3D%27M34%2084%20V164%20H166%20V84%27%2F%3E%3Cpath%20d%3D%27M86%20164%20V118%20H114%20V164%27%2F%3E%3Crect%20x%3D%2754%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27121%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M148%2050%20V31%20H160%20V60%27%2F%3E%3Cpath%20d%3D%27M8%20164%20H192%27%2F%3E%3C%2Fsvg%3E");opacity:1}
+.pag::after{bottom:14px;left:-46px;width:150px;height:135px;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20180%27%20fill%3D%27none%27%20stroke%3D%27%23E0EAD8%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M18%2086%20L100%2019%20L182%2086%27%2F%3E%3Cpath%20d%3D%27M34%2084%20V164%20H166%20V84%27%2F%3E%3Cpath%20d%3D%27M86%20164%20V118%20H114%20V164%27%2F%3E%3Crect%20x%3D%2754%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Crect%20x%3D%27121%27%20y%3D%27104%27%20width%3D%2725%27%20height%3D%2725%27%20rx%3D%272%27%2F%3E%3Cpath%20d%3D%27M148%2050%20V31%20H160%20V60%27%2F%3E%3Cpath%20d%3D%27M8%20164%20H192%27%2F%3E%3C%2Fsvg%3E");opacity:1}
 @media (max-width:360px){.pag::before{right:-86px}.pag::after{display:none}}
 
 /* ---------- capa ---------- */
@@ -130,7 +130,7 @@ body{
   text-transform:uppercase;
   font-weight:600;
 }
-.botao:hover{background:#0F4A5C}
+.botao:hover{background:#24653A}
 
 /* ---------- sumário ---------- */
 .sumario-topo{text-align:center;padding:34px 0 20px}
@@ -187,7 +187,7 @@ body{
   background:var(--mar-claro);
   display:grid;place-items:center;
 }
-.grade a:hover .bolha{background:#CFE1E6}
+.grade a:hover .bolha{background:#D2EBC8}
 .bolha svg{width:23px;height:23px;stroke:var(--mar);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .vazio{text-align:center;color:var(--suave);font-size:14px;padding:26px 0;display:none}
 
@@ -231,7 +231,7 @@ body{
 /* ---------- barra das seções ---------- */
 .barra{
   position:sticky;top:0;z-index:5;
-  background:rgba(241,241,238,.93);
+  background:rgba(243,247,239,.93);
   backdrop-filter:blur(8px);
   margin:0 -22px;
   padding:13px 22px;
@@ -264,12 +264,12 @@ body{
 a.zap{
   display:inline-flex;align-items:center;gap:6px;vertical-align:-3px;
   background:var(--mar-claro);color:var(--mar);
-  border:1px solid #C7DBE2;border-radius:999px;
+  border:1px solid #C3DFB7;border-radius:999px;
   padding:4px 12px 4px 10px;margin:1px 0;
   font-family:var(--texto);font-size:14px;font-weight:700;
   text-decoration:none;white-space:nowrap;
 }
-a.zap:hover{background:#CFE1E6}
+a.zap:hover{background:#D2EBC8}
 a.zap svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
 .pag ul.itens{list-style:none;margin:0 0 13px;padding:0}
 .pag ul.itens li{
@@ -282,7 +282,7 @@ a.zap svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;
 .pag ul.itens li::before{
   content:"";position:absolute;left:0;top:14px;
   width:16px;height:16px;
-  background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2016%2016%27%20fill%3D%27none%27%20stroke%3D%27%2313596E%27%20stroke-width%3D%272.1%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M2.6%208.6%20L6.2%2012.2%20L13.4%203.9%27%2F%3E%3C%2Fsvg%3E") no-repeat center/contain;
+  background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2016%2016%27%20fill%3D%27none%27%20stroke%3D%27%232E7B47%27%20stroke-width%3D%272.1%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M2.6%208.6%20L6.2%2012.2%20L13.4%203.9%27%2F%3E%3C%2Fsvg%3E") no-repeat center/contain;
 }
 .destaque{
   background:var(--mar-claro);
@@ -367,7 +367,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 #capa{padding:0}
 #capa{padding:16px 16px 0}
 #capa::before,#capa::after{display:none}
-.hero{position:relative;width:100%;aspect-ratio:4/4.6;overflow:hidden;background:#0E3A48;border-radius:4px}
+.hero{position:relative;width:100%;aspect-ratio:4/4.6;overflow:hidden;background:#21462D;border-radius:4px}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
 .hero::after{content:"";position:absolute;inset:0;
   background:linear-gradient(to bottom,rgba(10,26,20,.34) 0%,rgba(10,26,20,0) 40%)}
@@ -378,7 +378,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   line-height:1.02;margin:1px 0 0;text-transform:uppercase;text-wrap:balance;color:var(--tinta);
 }
 .capa-fios{display:flex;align-items:center;gap:10px;margin:16px 26px 14px}
-.capa-fios span{flex:1;height:1px;background:rgba(22,39,47,.22)}
+.capa-fios span{flex:1;height:1px;background:rgba(27,44,33,.22)}
 .capa-fios i{width:5px;height:5px;background:var(--ouro-marca);transform:rotate(45deg)}
 .capa-nome{font-family:var(--display);font-size:26px;font-weight:500;letter-spacing:.01em;text-transform:none}
 .capa-local{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--suave);margin-top:7px}
@@ -402,10 +402,10 @@ figure.cena figcaption span{opacity:.8}
 .galeria button:hover img{transform:scale(1.04)}
 
 /* ---------- visualizador ---------- */
-.lb{position:fixed;inset:0;z-index:60;background:rgba(9,25,32,.96);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(13,30,19,.96);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px}
 .lb.on{display:flex}
 .lb img{max-width:100%;max-height:74vh;object-fit:contain;border-radius:10px}
-.lb .leg{color:#D7E5EA;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;text-align:center}
+.lb .leg{color:#DCEFD4;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;text-align:center}
 .lb .setas{display:flex;gap:10px}
 .lb button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;cursor:pointer;font-family:var(--texto)}
 .lb .setas button{padding:10px 22px;font-size:11.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase}
@@ -548,7 +548,7 @@ const GUIA = {
         {t:"p", v:"A casa é um sobrado, toda privativa, para <strong>até 8 hóspedes</strong>. São 2 quartos com ar condicionado, sala e cozinha integradas, e uma área de lazer fechada e espaçosa, com <strong>piscina privativa</strong>, varanda com rede e churrasqueira com banheiro e chuveiro."},
         {t:"p", v:"Preparamos este guia para você não precisar perguntar nada e simplesmente aproveitar. Aqui você encontra:"},
         {t:"ul", v:[
-          "Como entrar, com o cofre de chaves",
+          "Horários de entrada e saída",
           "A senha do wifi e como usar a casa",
           "A piscina, a varanda e a churrasqueira",
           "Praias, cachoeiras, restaurantes e o centro histórico"
@@ -561,20 +561,20 @@ const GUIA = {
       blocos:[
         {t:"h2", v:"Entrada e saída"},
         {t:"h3", v:"Chegada"},
-        {t:"p", v:"Você pode chegar a partir das <strong>[[horário de entrada]]</strong>. A entrada é autônoma: as chaves ficam num <strong>cofre de chaves</strong>, então não precisa esperar ninguém."},
-        {t:"destaque", v:"<strong>A senha do cofre vai por mensagem</strong>[[Onde fica o cofre e quando a senha é enviada ao hóspede]]"},
+        {t:"p", v:"Você pode chegar a partir das <strong>15h</strong>."},
+        {t:"destaque", v:"<strong>Como entrar</strong>[[Como o hóspede entra na casa e quando recebe as orientações]]"},
         {t:"ul", v:[
           "Há <strong>estacionamento gratuito</strong> dentro da propriedade, e também na rua.",
           "A casa é um <strong>sobrado</strong>, então vale planejar a subida da bagagem."
         ]},
         {t:"h3", v:"Saída"},
-        {t:"p", v:"A saída é até as <strong>[[horário de saída]]</strong>. Antes de ir embora, uma passadinha rápida:"},
+        {t:"p", v:"A saída é até as <strong>11h</strong>. Antes de ir embora, uma passadinha rápida:"},
         {t:"ul", v:[
-          "Junte o lixo em sacos plásticos e deixe [[onde deixar o lixo na saída]].",
+          "Junte o lixo em sacos plásticos e deixe na <strong>caçamba amarela</strong> que fica do lado de fora, na saída do condomínio.",
           "Deixe a louça lavada.",
           "Apague bem as brasas da churrasqueira, se tiver usado.",
           "Feche as janelas, desligue o ar condicionado e as luzes.",
-          "Devolva as chaves ao cofre e embaralhe a senha.",
+          "[[Onde deixar as chaves na saída]]",
           "Dê uma olhada nos quartos, nos banheiros e na área da churrasqueira, para não esquecer nada."
         ]},
         {t:"nota", v:"Esqueceu alguma coisa? Avise a gente, que damos um jeito de enviar."}
@@ -599,10 +599,10 @@ const GUIA = {
         {t:"destaque", v:"<strong>Cozinha com o básico</strong>Deixamos óleo, sal e pimenta, além de sabonete e produtos de limpeza, para ninguém precisar sair correndo no mercado assim que chega."},
         {t:"h3", v:"Enxoval"},
         {t:"ul", v:[
-          "Deixamos <strong>roupa de cama de algodão</strong> nos leitos.",
-          "Toalhas: [[fornecemos toalhas de banho? E de piscina?]]",
+          "Deixamos <strong>lençol de elástico, travesseiros, fronhas e mantas</strong> em todos os leitos, além de <strong>toalhas de rosto e panos de prato</strong>.",
+          "<strong>Não fornecemos toalhas de banho nem cobre leito.</strong> Traga as suas, e também as de piscina.",
           "Há secador de cabelo, ferro de passar e varal à disposição.",
-          "Troca de enxoval ou limpeza extra durante a estadia: [[é possível? Qual o valor?]]"
+          "Quer uma <strong>limpeza extra</strong> durante a estadia? Custa <strong>R$ 150</strong>, já com a troca do enxoval. É só chamar no WhatsApp."
         ]},
         {t:"h3", v:"Segurança"},
         {t:"ul", v:[
@@ -617,7 +617,7 @@ const GUIA = {
       blocos:[
         {t:"h2", v:"Perguntas frequentes"},
         {t:"h3", v:"Quantas pessoas cabem?"},
-        {t:"p", v:"Oito. O quarto de casal tem cama queen e o segundo quarto tem 4 camas de solteiro. [[Onde dormem os outros 3 hóspedes: sofá cama, colchões?]]"},
+        {t:"p", v:"Oito. O quarto de casal tem cama queen, o segundo quarto tem 4 camas de solteiro e na sala há um <strong>sofá retrátil de casal</strong>."},
         {t:"h3", v:"A piscina é só da casa?"},
         {t:"p", v:"É sim! A piscina é <strong>privativa</strong>, no quintal cercado, junto com a varanda e a churrasqueira."},
         {t:"h3", v:"Posso levar meu pet?"},
@@ -635,8 +635,8 @@ const GUIA = {
         {t:"h3", v:"O que preciso levar?"},
         {t:"ul", v:[
           "Produtos de higiene pessoal.",
-          "[[Toalhas, se não forem fornecidas]]",
-          "[[Carvão, se não estiver incluído]]"
+          "<strong>Toalhas de banho e de piscina</strong>, e cobre leito, se costuma usar.",
+          "<strong>Carvão</strong> para a churrasqueira."
         ]},
         {t:"h3", v:"Dá para chegar sem carro?"},
         {t:"p", v:"Dá. Há um <strong>ponto de ônibus na porta do condomínio</strong>. Mas com carro fica tudo mais perto, principalmente as praias e cachoeiras."}
@@ -649,8 +649,8 @@ const GUIA = {
         {t:"foto", v:"14", alt:"Cozinha"},
         {t:"h3", v:"Wifi"},
         {t:"dados", itens:[
-          {k:"Rede", v:"[[nome da rede]]", copiar:false},
-          {k:"Senha", v:"[[senha do wifi]]", copiar:true}
+          {k:"Rede", v:"Cleber", copiar:false},
+          {k:"Senha", v:"Cleber4175", copiar:true}
         ]},
         {t:"p", v:"Se o wifi cair, é só nos chamar."},
         {t:"h3", v:"Cozinha"},
@@ -670,6 +670,7 @@ const GUIA = {
         {t:"ul", v:[
           "<strong>Quarto 1:</strong> cama queen.",
           "<strong>Quarto 2:</strong> 4 camas de solteiro.",
+          "<strong>Sala:</strong> sofá retrátil de casal.",
           "Há local para guardar as roupas, e um espaço de trabalho num quarto com porta."
         ]},
         {t:"h3", v:"TV e leitura"},
@@ -703,7 +704,7 @@ const GUIA = {
         {t:"h3", v:"Churrasqueira"},
         {t:"p", v:"A churrasqueira de alvenaria fica numa área coberta, com pia, bancada e poltronas, e tem <strong>banheiro com chuveiro</strong> ao lado. É só de vocês."},
         {t:"ul", v:[
-          "Há utensílios para churrasco. Carvão: [[incluso ou o hóspede traz?]]",
+          "Há utensílios para churrasco. <strong>O carvão não está incluído</strong>, traga o seu.",
           "Apague bem as brasas ao terminar e deixe a grelha limpa.",
           "Nunca deixe a churrasqueira acesa sem ninguém por perto."
         ]}
@@ -825,8 +826,10 @@ const GUIA = {
       blocos:[
         {t:"h2", v:"Como chegar"},
         {t:"h3", v:"Endereço"},
-        {t:"p", v:"[[Endereço completo, Caboré, Paraty RJ]]"},
-        {t:"p", v:"[[Link do Google Maps e do Waze]]"},
+        {t:"p", v:"BR 101, km 572, <strong>Condomínio Portal do Corumbê</strong>, Caboré, Paraty, Rio de Janeiro."},
+        {t:"lugares", v:[
+          {n:"Condomínio Portal do Corumbê", d:"Abre direto no Google Maps, com a rota até a portaria.", url:"https://maps.app.goo.gl/mfkWe8coajL8CRpj8"}
+        ]},
         {t:"atencao", v:"<strong>Na descida da serra o sinal de celular falha</strong>Deixe a rota ligada antes de começar a descer. Mesmo sem sinal o Google Maps leva você até a porta. Se desligar a rota, sem sinal ele não consegue recalcular. Vale tirar um print desta tela antes de sair."},
         {t:"h3", v:"De carro"},
         {t:"ul", v:[
