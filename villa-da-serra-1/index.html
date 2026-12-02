@@ -133,7 +133,9 @@ body{
 .botao:hover{background:#0F4A5C}
 
 /* ---------- sumário ---------- */
-.sumario-topo{text-align:center;padding:34px 0 20px}
+.sumario-topo{display:flex;align-items:center;gap:12px;padding:30px 0 20px}
+.sumario-logo{width:84px;height:auto;flex:none;display:block}
+.sumario-txt{flex:1;min-width:0;text-align:center}
 .sumario-topo h1{
   font-family:var(--display);
   font-weight:500;
@@ -465,8 +467,11 @@ figure.cena figcaption span{opacity:.8}
   <!-- SUMÁRIO -->
   <section class="pag" id="sumario">
     <div class="sumario-topo">
-      <h1>Bem vindo</h1>
-      <p>Aproveite sua estadia</p>
+      <img class="sumario-logo" src="../logo-verde.png" alt="Villa da Serra">
+      <div class="sumario-txt">
+        <h1>Bem vindo</h1>
+        <p>Aproveite sua estadia</p>
+      </div>
     </div>
     <div class="busca">
       <svg aria-hidden="true"><use href="#i-lupa"/></svg>
