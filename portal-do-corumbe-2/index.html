@@ -910,7 +910,7 @@ function blocoHTML(b){
       }).join("");
     case "botao": return pendente(b.href)
         ? `<p>${marcar(b.href)}</p>`
-        : `<p><a class="botao" href="${esc(b.href)}" target="_blank" rel="noopener">${esc(b.v)}</a></p>`;
+        : `<p style="text-align:center"><a class="botao" href="${esc(b.href)}" target="_blank" rel="noopener">${esc(b.v)}</a></p>`;
     default: return "";
   }
 }

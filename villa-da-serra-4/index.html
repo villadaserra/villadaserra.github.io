@@ -583,7 +583,7 @@ const GUIA = {
         {t:"h3", v:"Durante a estadia"},
         {t:"p", v:"Nada de arrumação por aqui. Só pedimos dois cuidados simples:"},
         {t:"ul", v:[
-          "Coloque o lixo na lixeira <strong>todos os dias</strong>. [[Onde fica a lixeira]]",
+          "Coloque o lixo na lixeira <strong>todos os dias</strong>. Cada casa tem a sua, no <strong>quintal, perto da área gourmet</strong>. Se ela encher, esvazie na <strong>lixeira externa ao lado da garagem</strong>.",
           "Deixe louças e panelas na pia sem restos de comida."
         ]},
         {t:"h3", v:"Saída"},
@@ -591,11 +591,11 @@ const GUIA = {
         {t:"destaque", v:"<strong>Você não precisa limpar a casa antes de sair!</strong>Sua comodidade é parte da nossa estadia. Apenas pedimos que não acumule lixo durante a sua hospedagem."},
         {t:"p", v:"Antes de ir embora, uma passadinha rápida:"},
         {t:"ul", v:[
-          "Junte o lixo em sacos plásticos e deixe na lixeira.",
+          "Junte o lixo em sacos plásticos e deixe na lixeira da casa, no quintal. Se estiver cheia, leve para a lixeira externa ao lado da garagem.",
           "Deixe a louça lavada.",
           "Apague bem as brasas da churrasqueira, se tiver usado.",
           "Feche as janelas, desligue o ar condicionado e as luzes.",
-          "Dê uma olhada nas duas suítes, no lavabo, na área gourmet e na lavanderia, para não esquecer nada."
+          "Dê uma olhada nas duas suítes, no lavabo e na área gourmet, para não esquecer nada."
         ]},
         {t:"nota", v:"Esqueceu alguma coisa? Avise a gente, que damos um jeito de enviar."}
       ]
@@ -622,7 +622,7 @@ const GUIA = {
         {t:"p", v:"Para a segurança de todos, há câmeras <strong>só nas áreas externas e comuns</strong>: em frente à garagem, do outro lado da rua e na entrada da Villa. <strong>Não há câmeras dentro das casas</strong> nem nas áreas privativas."},
         {t:"h3", v:"O que deixamos para a sua chegada"},
         {t:"destaque", v:"<strong>Um mimo para o primeiro dia</strong>Deixamos café, óleo, sal e pimenta na cozinha, e sabonete, papel higiênico, xampu e condicionador em sachê no banheiro, para que ninguém precise sair correndo no mercado assim que chega."},
-        {t:"p", v:"Para o resto da estadia, e para os produtos de limpeza em geral, sugerimos comprar o que for usar. Veja as dicas em Compras."},
+        {t:"p", v:"Para o resto da estadia, e para os produtos de limpeza em geral, sugerimos comprar o que for usar. O Mercado Cordeiro fica a poucos metros da casa, veja em Compras."},
         {t:"h3", v:"Enxoval"},
         {t:"ul", v:[
           "<strong>Roupa de cama e banho estão incluídas</strong>: 1 jogo por hóspede, com roupa de cama de algodão.",
@@ -848,6 +848,8 @@ const GUIA = {
       blocos:[
         {t:"h2", v:"Compras e mercado"},
         {t:"lugares", v:[
+          {n:"Mercado Cordeiro", d:"A poucos metros da casa! Perfeito para as compras rápidas do dia a dia e para aquele item que faltou.", url:"https://maps.app.goo.gl/bPTBfG3DM1VNgJg68"},
+          {n:"Café da Ponte Padaria", d:"Para o café da manhã e para o pão fresco do dia, quando bater vontade de começar a manhã fora de casa.", url:"https://share.google/lgUGR28wCpjDWrsdn"},
           {n:"Super Carlão Supermercados Avenida", d:"Supermercado bem avaliado, para o abastecimento grande da cozinha."},
           {n:"Droga Raia", d:"No centro de Paraty. Rede grande, fácil de achar."},
           {n:"Farmácias em Paraty", d:"Busca ao vivo no mapa, para ver qual está aberta na hora.", url:"https://www.google.com/maps/search/farmacia+Paraty"}
@@ -952,7 +954,7 @@ function blocoHTML(b){
       }).join("");
     case "botao": return pendente(b.href)
         ? `<p>${marcar(b.href)}</p>`
-        : `<p><a class="botao" href="${esc(b.href)}" target="_blank" rel="noopener">${esc(b.v)}</a></p>`;
+        : `<p style="text-align:center"><a class="botao" href="${esc(b.href)}" target="_blank" rel="noopener">${esc(b.v)}</a></p>`;
     default: return "";
   }
 }
