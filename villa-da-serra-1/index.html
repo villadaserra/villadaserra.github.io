@@ -332,6 +332,7 @@ a.zap svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;
 .lugar{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:15px 16px;margin-bottom:11px}
 .lugar h4{margin:0 0 4px;font-size:16px;font-weight:600}
 .lugar p{margin:0 0 10px;font-size:14px;color:var(--suave);line-height:1.5}
+.lugar a + a{margin-left:18px}
 .lugar a{
   display:inline-flex;align-items:center;gap:6px;
   color:var(--mar);text-decoration:none;font-size:12.5px;font-weight:600;
@@ -826,7 +827,7 @@ const GUIA = {
       blocos:[
         {t:"h2", v:"Compras e mercado"},
         {t:"lugares", v:[
-          {n:"Mercado Cordeiro", d:"A poucos metros da casa! Perfeito para as compras rápidas do dia a dia e para aquele item que faltou.", url:"https://maps.app.goo.gl/bPTBfG3DM1VNgJg68"},
+          {n:"Mercado Cordeiro", d:"A poucos metros da casa! Perfeito para as compras rápidas do dia a dia e para aquele item que faltou. Também faz delivery pelo WhatsApp: pedidos das 8h às 16h30, taxa de entrega de R$ 5,00 e grátis em compras acima de R$ 100,00.", url:"https://maps.app.goo.gl/bPTBfG3DM1VNgJg68", zap:"https://wa.me/5524998614736"},
           {n:"Café da Ponte Padaria", d:"Para o café da manhã e para o pão fresco do dia, quando bater vontade de começar a manhã fora de casa.", url:"https://share.google/lgUGR28wCpjDWrsdn"},
           {n:"Super Carlão Supermercados Avenida", d:"Supermercado bem avaliado, para o abastecimento grande da cozinha."},
           {n:"Droga Raia", d:"No centro de Paraty, a cerca de 4 km da casa. Rede grande, fácil de achar."},
@@ -924,7 +925,8 @@ function blocoHTML(b){
     case "lugares": return b.v.map(l => {
         const link = pendente(l.n) ? ""
           : `<a href="${l.url || mapa(l.busca || l.n)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-mapa"/></svg>Ver no mapa</a>`;
-        return `<div class="lugar"><h4>${marcar(l.n)}</h4><p>${marcar(l.d)}</p>${link}</div>`;
+        const zap = l.zap ? `<a href="${esc(l.zap)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Delivery</a>` : "";
+        return `<div class="lugar"><h4>${marcar(l.n)}</h4><p>${marcar(l.d)}</p>${link}${zap}</div>`;
       }).join("");
     case "botao": return pendente(b.href)
         ? `<p>${marcar(b.href)}</p>`
