@@ -810,7 +810,8 @@ const GUIA = {
           {n:"Fazenda Bananal Paraty", d:"Vizinha da Villa, com passeio e natureza."},
           {n:"Centro Histórico de Paraty", d:"A cerca de 15 minutos de carro. Ruas de pedra, casario colonial e igrejas. Deixe o carro fora e vá a pé."},
           {n:"Cachoeira do Tobogã", d:"Famosa pelo tobogã natural na pedra. A mais divertida da região."},
-          {n:"Passeio de barco pelas ilhas", d:"Paraty tem 65 ilhas e 60 praias. As saídas são do cais."}
+          {n:"Trilha do Leão: jipe e quadriciclo", d:"Passeios de jipe e quadriciclo por cachoeiras, praias, trilhas, alambiques e Trindade, com conforto e guia especializado. <strong>Hóspedes do Villa da Serra têm desconto</strong>, e o passeio pode começar na própria casa. Contato: (12) 99647 8319.", semMapa:true, zap:"https://wa.me/5512996478319", zl:"WhatsApp"},
+          {n:"Passeio de barco com o Flafasel", d:"Conheça as melhores ilhas e praias da baía de Paraty. Contato: (24) 99256 4068.", semMapa:true, zap:"https://wa.me/5524992564068", zl:"WhatsApp"}
         ]},
         {t:"nota", v:"Confira a condição da estrada antes de subir para as cachoeiras, principalmente depois de chuva."}
       ]
@@ -837,7 +838,8 @@ const GUIA = {
           {n:"Café da Ponte Padaria", d:"Para o café da manhã e para o pão fresco do dia, quando bater vontade de começar a manhã fora de casa.", url:"https://share.google/lgUGR28wCpjDWrsdn"},
           {n:"Super Carlão Supermercados Avenida", d:"Supermercado bem avaliado, para o abastecimento grande da cozinha."},
           {n:"Droga Raia", d:"No centro de Paraty. Rede grande, fácil de achar."},
-          {n:"Farmácias perto da casa", d:"Busca ao vivo no mapa, para ver qual está aberta na hora.", url:"https://www.google.com/maps/search/farmacia/@-23.22439,-44.7628748,14z"}
+          {n:"Farmácias perto da casa", d:"Busca ao vivo no mapa, para ver qual está aberta na hora.", url:"https://www.google.com/maps/search/farmacia/@-23.22439,-44.7628748,14z"},
+          {n:"Cestas da Maíra", d:"Cestas e experiências especiais: café da manhã, tábua de frios, decoração romântica, aniversários e surpresas. Contato: (12) 99174 9570.", semMapa:true, zap:"https://wa.me/5512991749570", zl:"WhatsApp"}
         ]},
         {t:"nota", v:"Deixamos detergente, papel higiênico, sal, açúcar e café para a sua chegada. Faça o mercado grande no primeiro dia, porque em alta temporada e feriado a cidade lota."}
       ]
@@ -933,9 +935,9 @@ function blocoHTML(b){
     case "cena": return `<figure class="cena"><div class="moldura"><img src="${esc(b.v)}" loading="lazy" alt="${attr(b.alt || "")}"></div><figcaption><b>${esc(b.leg || "")}</b> <span>· foto de ${esc(b.cred || "")}, ${esc(b.lic || "")}, via Wikimedia Commons</span></figcaption></figure>`;
     case "galeria": return `<div class="galeria">${FOTOS.map((f, i) => `<button type="button" data-foto="${i}" aria-label="Ampliar: ${attr(f.l)}"><img src="${f.a}t.jpg" loading="lazy" alt="${attr(f.l)}"></button>`).join("")}</div>`;
     case "lugares": return b.v.map(l => {
-        const link = pendente(l.n) ? ""
+        const link = (pendente(l.n) || l.semMapa) ? ""
           : `<a href="${l.url || mapa(l.busca || l.n)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-mapa"/></svg>Ver no mapa</a>`;
-        const zap = l.zap ? `<a href="${esc(l.zap)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Delivery</a>` : "";
+        const zap = l.zap ? `<a href="${esc(l.zap)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>${esc(l.zl || "Delivery")}</a>` : "";
         return `<div class="lugar"><h4>${marcar(l.n)}</h4><p>${marcar(l.d)}</p>${link}${zap}</div>`;
       }).join("");
     case "botao": return pendente(b.href)
